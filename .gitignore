@@ -1,0 +1,13 @@
+# 构建产物
+libfhkernel.so
+*.o
+*.so
+
+# 重压数据与基准运行库（确定性可再生成，不入库）
+data/stress/
+data/bench_runs/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
